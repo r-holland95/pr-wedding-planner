@@ -48,7 +48,8 @@ section{padding:clamp(48px,9vw,74px) 0}
 .sub{color:#6b5a55;max-width:660px;margin-bottom:32px;font-size:clamp(.95rem,3.2vw,1rem)}
 
 .countrytabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;border-bottom:1px solid #e2d4c6;padding-bottom:16px}
-.ctab{font-family:'Fraunces',serif;font-size:1rem;border:1.5px solid #5a1f30;background:transparent;color:#5a1f30;padding:9px 20px;border-radius:8px;cursor:pointer;transition:.2s}
+.ctab{font-family:'Fraunces',serif;font-size:1rem;border:1.5px solid #5a1f30;background:transparent;color:#5a1f30;padding:9px 20px;border-radius:8px;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:8px}
+.tflag{width:22px;height:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
 .ctab:hover{background:rgba(90,31,48,.07)}
 .ctab.active{background:#5a1f30;color:#fbf7f0}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
@@ -67,7 +68,8 @@ section{padding:clamp(48px,9vw,74px) 0}
 .tier.dream{background:#e9c5cd;color:#7a2b3e}
 .card .top{padding:18px 22px 4px}
 .card h3{font-size:clamp(1.25rem,4.5vw,1.45rem);line-height:1.14;color:#5a1f30}
-.card .loc{font-size:.85rem;color:#a9596a;margin-top:4px}
+.card .loc{font-size:.85rem;color:#a9596a;margin-top:6px;display:flex;align-items:center;gap:7px}
+.cflag{width:22px;height:15px;border-radius:2px;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 .card .body{padding:6px 22px 0;flex:1}
 .card .desc{font-size:.92rem;color:#544a46;margin:10px 0 16px}
 .meta{display:flex;gap:18px;font-size:.82rem;color:#6b5a55;border-top:1px dashed #e2d4c6;padding-top:14px}
@@ -94,7 +96,7 @@ select{width:100%;padding:13px;border-radius:10px;border:1px solid rgba(255,255,
 .readout .lbl{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#d9c6bd;margin-bottom:6px}
 .bd{margin-top:18px;font-size:.9rem}
 .bd div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dotted rgba(255,255,255,.15)}
-.flag{margin-top:16px;font-size:.86rem;padding:11px 14px;border-radius:10px}
+.flag{margin-top:16px;font-size:.86rem;padding:11px 14px;border-radius:10px;width:100%;box-sizing:border-box;line-height:1.5}
 .flag.ok{background:rgba(124,138,61,.4)}
 .flag.warn{background:rgba(176,90,60,.4)}
 
@@ -129,7 +131,7 @@ footer b{color:#c2cf94}
     </div>
     <div class="pills">
       <div class="pill">Guests <b>50-75</b></div>
-      <div class="pill">Budget <b>$10K-$20K</b></div>
+      <div class="pill">Budget <b>$15K-$30K</b></div>
       <div class="pill">Style <b>Villa / Hacienda</b></div>
     </div>
   </div>
@@ -140,8 +142,8 @@ footer b{color:#c2cf94}
     <p class="sub">Each card shows an illustrated preview in your palette, the estimated venue + core package for ~60 guests, and a link straight to the venue. Pick a country, then filter by how they sit against your target budget.</p>
     <div class="countrytabs" id="countrytabs">
       <button class="ctab active" data-c="all">All</button>
-      <button class="ctab" data-c="pr">🇵🇷 Puerto Rico</button>
-      <button class="ctab" data-c="co">🇨🇴 Colombia</button>
+      <button class="ctab" data-c="pr"><svg class="tflag" width="22" height="15" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg"><rect width="30" height="20" fill="#fff"/><rect y="0" width="30" height="4" fill="#ED0000"/><rect y="8" width="30" height="4" fill="#ED0000"/><rect y="16" width="30" height="4" fill="#ED0000"/><path d="M0 0 L15 10 L0 20 Z" fill="#0050F0"/><path d="M3.6 7.3 l1.1 3.4 -2.9 -2.1 h3.6 l-2.9 2.1 z" fill="#fff"/></svg>Puerto Rico</button>
+      <button class="ctab" data-c="co"><svg class="tflag" width="22" height="15" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg"><rect width="30" height="10" fill="#FCD116"/><rect y="10" width="30" height="5" fill="#003893"/><rect y="15" width="30" height="5" fill="#CE1126"/></svg>Colombia</button>
     </div>
     <div class="filters" id="filters">
       <button class="fbtn active" data-f="all">All venues</button>
@@ -194,7 +196,7 @@ footer b{color:#c2cf94}
   </div>
 </section>
 <footer>
-  <div class="wrap">Mulberry Grove - An intimate Puerto Rico &amp; Colombia celebration - <b>50-75 guests</b> - <b>$10K-$20K</b><br>Confirm all pricing and availability with venues directly before booking.</div>
+  <div class="wrap">Mulberry Grove - An intimate Puerto Rico &amp; Colombia celebration - <b>50-75 guests</b> - <b>$15K-$30K</b><br>Confirm all pricing and availability with venues directly before booking.</div>
 </footer>
 <script>
 function art(a,b,c){return '<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+
@@ -222,7 +224,7 @@ const venues=[
    d:"Raw-space villa: garden ceremony, lakeside cocktail pavilion, artisan ballroom and bridal/groom suites. Bring your own caterer to control spend.",
    cap:"50-132 guests",lodge:"Off-site",price:"$3K + vendors",sub:"space from $3K",
    url:"https://www.zola.com/wedding-vendors/wedding-venues/vizcaya-villa"},
-  {n:"Hacienda Siesta Alegre",l:"Rio Grande (30 min from San Juan)",t:"stretch",
+  {n:"Hacienda Siesta Alegre",l:"Rio Grande (30 min from San Juan)",t:"fit",
    art:art("#8a5a2c","#5a1f30","#d8a7ad"),
    d:"Spanish-colonial hacienda near El Yunque - arched doorways, terracotta roofs, exclusive use on your day. Romantic, well-known, and garden-rich.",
    cap:"Intimate up to 200",lodge:"Nearby",price:"$15K-$22K",sub:"venue + catering, ~60",
@@ -237,12 +239,12 @@ const venues=[
    d:"Classic Caribbean hacienda on a former sugarcane plantation - the two-level 'Mi Casa', tropical gardens, fountains and fields. Rustic-elegant and extremely convenient to the airport.",
    cap:"Up to 480 guests",lodge:"Off-site (near San Juan)",price:"$12K-$18K",sub:"venue + catering, ~60",
    url:"https://www.discoverpuertorico.com/profile/hacienda-campo-rico/1437"},
-  {n:"Casa de Espana",l:"Old San Juan (historic)",t:"stretch",
+  {n:"Casa de Espana",l:"Old San Juan (historic)",t:"fit",
    art:art("#a9596a","#5a1f30","#b08833"),
    d:"1934 Moorish-Revival palace on the National Register - Andalusian courtyard for the ceremony, ornate chandelier ballroom for the reception. Best with a planner; great if you don't speak Spanish.",
    cap:"Up to 200 guests",lodge:"Old San Juan hotels",price:"$14K-$22K",sub:"venue + vendors, ~60",
    url:"https://celebramievento.com/en/venues/casa-de-espana/"},
-  {n:"The Royal Isabela",l:"Isabela (clifftop)",t:"dream",
+  {n:"The Royal Isabela",l:"Isabela (clifftop)",t:"stretch",
    art:art("#5a1f30","#3f1322","#a9596a"),
    d:"Clifftop ceremonies over crystal water, farm-to-table cuisine by an award-winning chef, exotic gardens, and a little house for the wedding party.",
    cap:"Intimate",lodge:"On-site casitas",price:"$20K-$30K+",sub:"venue + dining",
@@ -252,17 +254,17 @@ const venues=[
    d:"The island's most private setting - private villas, spa, on-site chef, palm-framed open-air ceremonies. The ultimate splurge.",
    cap:"Up to 200",lodge:"On-site villas",price:"$50K+ min",sub:"luxury minimum",
    url:"https://www.ritzcarlton.com/en/hotels/sjuri-dorado-beach-a-ritz-carlton-reserve/weddings/"},
-  {n:"Casa 1537",l:"Cartagena - Walled City",t:"stretch",c:"co",
+  {n:"Casa 1537",l:"Cartagena - Walled City",t:"fit",c:"co",
    art:art("#a9596a","#5a1f30","#b08833"),
    d:"Iconic 16th-century colonial mansion in Cartagena's historic center. Six salons + two outdoor courtyards, stone arches, candlelit grand hall, and 8 on-site guest rooms. Books out year-round - reserve early.",
    cap:"Intimate to large",lodge:"8 on-site rooms",price:"$18K-$28K",sub:"venue + catering, ~60",
    url:"https://www.casa1537.com/?lang=en"},
-  {n:"Casa de Buganvilias",l:"Villa de Leiva (Boyaca highlands)",t:"fit",
+  {n:"Casa de Buganvilias",l:"Villa de Leiva (Boyaca highlands)",t:"fit",c:"co",
    art:art("#7c8a3d","#5a1f30","#d8a7ad"),
    d:"Countryside destination venue surrounded by bougainvillea and mountain views near the colonial town of Villa de Leiva. Magical, garden-forward setting - strong fit for the boho Mulberry Grove palette.",
    cap:"Medium weddings",lodge:"Nearby in town",price:"$10K-$16K",sub:"venue + pkg, ~60",
    url:"https://www.casadebuganvilias.com/"},
-  {n:"Villa Celeste",l:"Llanogrande / Rionegro (near Medellin)",t:"fit",
+  {n:"Villa Celeste",l:"Llanogrande / Rionegro (near Medellin)",t:"fit",c:"co",
    art:art("#c2cf94","#7c8a3d","#eef0db"),
    d:"Countryside estate 15 min from Medellin's airport - a striking 21x21m main hall with 8m ceilings plus expansive green lawns. Suits boho, modern, rustic or elegant looks. Up to 350 guests.",
    cap:"Up to 350 guests",lodge:"Nearby hotels",price:"$10K-$20K",sub:"venue + vendors, ~60",
@@ -270,6 +272,21 @@ const venues=[
 ];
 const tierName={fit:"In budget",stretch:"Stretch",dream:"Dream / over"};
 const grid=document.getElementById('grid');
+function flagSVG(c){
+  if(c==='co'){
+    return '<svg class="cflag" width="22" height="15" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" aria-label="Colombia">'+
+      '<rect width="30" height="10" fill="#FCD116"/>'+
+      '<rect y="10" width="30" height="5" fill="#003893"/>'+
+      '<rect y="15" width="30" height="5" fill="#CE1126"/></svg>';
+  }
+  return '<svg class="cflag" width="22" height="15" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg" aria-label="Puerto Rico">'+
+    '<rect width="30" height="20" fill="#fff"/>'+
+    '<rect y="0" width="30" height="4" fill="#ED0000"/>'+
+    '<rect y="8" width="30" height="4" fill="#ED0000"/>'+
+    '<rect y="16" width="30" height="4" fill="#ED0000"/>'+
+    '<path d="M0 0 L15 10 L0 20 Z" fill="#0050F0"/>'+
+    '<path d="M3.6 7.3 l1.1 3.4 -2.9 -2.1 h3.6 l-2.9 2.1 z" fill="#fff"/></svg>';
+}
 let curCountry='all',curTier='all';
 function render(){
   grid.innerHTML='';
@@ -279,11 +296,11 @@ function render(){
   });
   if(!list.length){grid.innerHTML='<p class="note">No venues match this filter.</p>';return;}
   list.forEach(v=>{
-    const flag=(v.c||'pr')==='co'?'🇨🇴 ':'🇵🇷 ';
+    const fl=flagSVG(v.c||'pr');
     grid.insertAdjacentHTML('beforeend',
     '<div class="card">'+
       '<div class="photo">'+v.art+'<span class="tier '+v.t+'">'+tierName[v.t]+'</span></div>'+
-      '<div class="top"><h3>'+v.n+'</h3><div class="loc">'+flag+v.l+'</div></div>'+
+      '<div class="top"><h3>'+v.n+'</h3><div class="loc">'+fl+'<span>'+v.l+'</span></div></div>'+
       '<div class="body"><p class="desc">'+v.d+'</p>'+
         '<div class="meta"><div>Capacity<b>'+v.cap+'</b></div><div>Lodging<b>'+v.lodge+'</b></div></div></div>'+
       '<div class="price"><div class="pl">Estimated</div><div class="pn">'+v.price+' <small>'+v.sub+'</small></div></div>'+
@@ -317,8 +334,9 @@ function calc(){
     '<div><span>Coordinator</span><span>'+fmt(planner)+'</span></div>'+
     '<div><span>Music, favors, misc.</span><span>'+fmt(music+favors+stationery+misc)+'</span></div>';
   const flag=document.getElementById('flag');
-  if(total<=20000){flag.className='flag ok';flag.textContent='Within your $10K-$20K target. Nice work.';}
-  else if(total<=26000){flag.className='flag warn';flag.textContent='Slightly over - trim guests, go off-peak, or use a raw-space villa with your own vendors.';}
+  if(total<15000){flag.className='flag ok';flag.textContent='Under your $15K-$30K range - room to upgrade the venue, food, or florals if you like.';}
+  else if(total<=30000){flag.className='flag ok';flag.textContent='Within your $15K-$30K target. Nice work.';}
+  else if(total<=36000){flag.className='flag warn';flag.textContent='Slightly over - trim guests, go off-peak, or use a raw-space villa with your own vendors.';}
   else{flag.className='flag warn';flag.textContent='Well over budget. Consider villa + own caterer, off-peak dates, or fewer guests.';}
 }
 [g,tier,season,photo,flowers].forEach(el=>el.addEventListener('input',calc));calc();
