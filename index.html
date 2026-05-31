@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<title>Mulberry Grove — Puerto Rico Wedding Venues</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light only;
+  --merlot:#5a1f30;--merlot-deep:#3f1322;--mauve:#a9596a;--blush:#d8a7ad;
+  --olive:#7c8a3d;--sage:#c2cf94;--cream:#f6efe4;--shell:#fbf7f0;--ink:#2a1a1f;--line:#e2d4c6;--gold:#b08833;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Outfit',sans-serif;background:#fbf7f0 !important;color:#2a1a1f;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Fraunces',serif;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,24px);width:100%}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+
+header.hero{position:relative;min-height:78vh;display:flex;align-items:center;
+  padding-top:env(safe-area-inset-top);
+  background:radial-gradient(120% 90% at 78% 12%, rgba(169,89,106,.30), transparent 58%),
+    radial-gradient(90% 80% at 12% 90%, rgba(124,138,61,.28), transparent 60%),
+    linear-gradient(158deg,#5a1f30 0%, #461726 55%, #3f1322 100%);
+  color:#fbf7f0;overflow:hidden;}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px;opacity:.5;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-top:60px;padding-bottom:60px}
+.tagline{letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:#c2cf94;margin-bottom:20px;opacity:0;animation:rise .8s .1s forwards}
+.hero h1{font-size:clamp(2.4rem,9vw,5.4rem);line-height:1.04;letter-spacing:-.02em;opacity:0;animation:rise .9s .25s forwards}
+.hero h1 em{font-style:italic;color:#d8a7ad}
+.hero p.lead{max-width:520px;margin-top:22px;font-size:clamp(1rem,3.4vw,1.12rem);color:#f1e2d8;opacity:0;animation:rise .9s .45s forwards}
+.swatches{display:flex;gap:10px;margin-top:28px;opacity:0;animation:rise .9s .6s forwards}
+.sw{width:clamp(30px,8vw,38px);height:clamp(30px,8vw,38px);border-radius:50%;border:2px solid rgba(255,255,255,.5)}
+.hero .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;opacity:0;animation:rise .9s .75s forwards}
+.pill{border:1px solid rgba(255,255,255,.3);border-radius:40px;padding:8px 16px;font-size:.82rem;backdrop-filter:blur(4px)}
+.pill b{color:#c2cf94;font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+section{padding:clamp(48px,9vw,74px) 0}
+.sec-head{margin-bottom:8px}
+.sec-head h2{font-size:clamp(1.8rem,6vw,2.8rem);letter-spacing:-.01em;color:#5a1f30;line-height:1.1}
+.kick{letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:#a9596a;font-weight:600}
+.sub{color:#6b5a55;max-width:660px;margin-bottom:32px;font-size:clamp(.95rem,3.2vw,1rem)}
+
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.fbtn{font-family:'Outfit';font-size:.85rem;border:1px solid #e2d4c6;background:transparent;color:#2a1a1f;padding:10px 18px;border-radius:30px;cursor:pointer;transition:.2s}
+.fbtn:hover{border-color:#a9596a}
+.fbtn.active{background:#5a1f30;color:#fbf7f0;border-color:#5a1f30}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:clamp(18px,4vw,28px)}
+.card{background:#f6efe4;border:1px solid #e2d4c6;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 44px -24px rgba(90,31,48,.55)}
+.photo{height:190px;position:relative;overflow:hidden}
+.photo svg{width:100%;height:100%;object-fit:cover}
+.photo .tier{position:absolute;top:14px;left:14px;z-index:2;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:5px 12px;border-radius:20px;font-weight:600}
+.tier.fit{background:#e7eccb;color:#586b1e}
+.tier.stretch{background:#f1d9c4;color:#8a5a2c}
+.tier.dream{background:#e9c5cd;color:#7a2b3e}
+.card .top{padding:18px 22px 4px}
+.card h3{font-size:clamp(1.25rem,4.5vw,1.45rem);line-height:1.14;color:#5a1f30}
+.card .loc{font-size:.85rem;color:#a9596a;margin-top:4px}
+.card .body{padding:6px 22px 0;flex:1}
+.card .desc{font-size:.92rem;color:#544a46;margin:10px 0 16px}
+.meta{display:flex;gap:18px;font-size:.82rem;color:#6b5a55;border-top:1px dashed #e2d4c6;padding-top:14px}
+.meta b{display:block;font-family:'Fraunces';font-size:1.02rem;color:#2a1a1f;font-weight:500}
+.price{padding:14px 22px 0}
+.price .pl{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#9a8a82}
+.price .pn{font-family:'Fraunces';font-size:1.5rem;color:#7c8a3d}
+.price .pn small{font-size:.8rem;color:#9a8a82;font-family:'Outfit'}
+.cta{display:block;text-align:center;margin:18px 22px 22px;padding:13px;border-radius:30px;background:#5a1f30;color:#fbf7f0;text-decoration:none;font-size:.9rem;letter-spacing:.04em;transition:.2s}
+.cta:hover{background:#a9596a}
+
+.est{background:linear-gradient(155deg,#5a1f30,#3f1322);color:#fbf7f0;border-radius:24px;padding:clamp(24px,6vw,44px);margin-top:10px}
+.est h2{color:#fbf7f0}
+.est .grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,38px);margin-top:26px}
+.ctrl{margin-bottom:22px}
+.ctrl label{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:8px;color:#ecd9d0}
+.ctrl label span{color:#c2cf94;font-weight:600}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:6px;background:rgba(255,255,255,.22);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:50%;background:#a9596a;cursor:pointer;border:3px solid #fbf7f0}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#a9596a;cursor:pointer;border:3px solid #fbf7f0}
+select{width:100%;padding:13px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#461726;color:#fbf7f0;font-family:'Outfit';font-size:.95rem}
+.readout{background:rgba(0,0,0,.24);border-radius:16px;padding:clamp(20px,5vw,28px);display:flex;flex-direction:column;justify-content:center}
+.readout .big{font-family:'Fraunces';font-size:clamp(2.4rem,9vw,3rem);line-height:1;color:#c2cf94}
+.readout .lbl{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#d9c6bd;margin-bottom:6px}
+.bd{margin-top:18px;font-size:.9rem}
+.bd div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dotted rgba(255,255,255,.15)}
+.flag{margin-top:16px;font-size:.86rem;padding:11px 14px;border-radius:10px}
+.flag.ok{background:rgba(124,138,61,.4)}
+.flag.warn{background:rgba(176,90,60,.4)}
+
+.check{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.task{background:#f6efe4;border:1px solid #e2d4c6;border-radius:14px;padding:16px 18px;cursor:pointer;transition:.2s;-webkit-user-select:none;user-select:none}
+.task:hover{border-color:#a9596a}
+.task.done{background:#eef0db;border-color:#cdd6a0}
+.task.done .tt{text-decoration:line-through;color:#8a8f70}
+.task .when{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#a9596a;font-weight:600}
+.task .tt{font-size:1rem;margin-top:4px;color:#2a1a1f}
+.progressbar{height:10px;background:#f6efe4;border-radius:10px;overflow:hidden;margin:8px 0 26px;border:1px solid #e2d4c6}
+.progressbar i{display:block;height:100%;background:linear-gradient(90deg,#5a1f30,#7c8a3d);width:0;transition:width .4s}
+footer{background:#3f1322;color:#d9c6bd;padding:40px 0 calc(40px + env(safe-area-inset-bottom));text-align:center;font-size:.85rem}
+footer b{color:#c2cf94}
+.note{font-size:.78rem;color:#9a8a82;margin-top:30px;font-style:italic}
+@media(max-width:680px){.est .grid2{grid-template-columns:1fr}}
+@media(max-width:380px){.grid{grid-template-columns:1fr}.fbtn{flex:1 1 auto;text-align:center}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="tagline">Puerto Rico &middot; Mulberry Grove Wedding</div>
+    <h1>Say <em>"si"</em><br>among merlot &amp; moss.</h1>
+    <p class="lead">A curated planner for an intimate 50-75 guest celebration in deep wine, blush, and garden green - gorgeous villa-style venues with honest pricing.</p>
+    <div class="swatches">
+      <div class="sw" style="background:#5a1f30"></div>
+      <div class="sw" style="background:#a9596a"></div>
+      <div class="sw" style="background:#7c8a3d"></div>
+      <div class="sw" style="background:#c2cf94"></div>
+      <div class="sw" style="background:#f6efe4"></div>
+    </div>
+    <div class="pills">
+      <div class="pill">Guests <b>50-75</b></div>
+      <div class="pill">Budget <b>$10K-$20K</b></div>
+      <div class="pill">Style <b>Villa / Hacienda</b></div>
+    </div>
+  </div>
+</header>
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kick">The Shortlist</div><h2>Venues worth the flight</h2></div>
+    <p class="sub">Each card shows an illustrated preview in your palette, the estimated venue + core package for ~60 guests, and a link straight to the venue. Filter by how they sit against your target budget.</p>
+    <div class="filters" id="filters">
+      <button class="fbtn active" data-f="all">All venues</button>
+      <button class="fbtn" data-f="fit">In budget</button>
+      <button class="fbtn" data-f="stretch">Stretch</button>
+      <button class="fbtn" data-f="dream">Dream / over</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">Previews are illustrative; pricing reflects public package ranges and 2025-26 PR destination-wedding cost reports, and varies by season and day of week. Confirm directly with each venue. Peak season is roughly Dec-April.</p>
+  </div>
+</section>
+<section style="background:#f6efe4">
+  <div class="wrap">
+    <div class="sec-head"><div class="kick">Reality Check</div><h2>Budget estimator</h2></div>
+    <p class="sub">Slide your guest count and pick a venue tier to see a realistic all-in estimate.</p>
+    <div class="est">
+      <div class="grid2">
+        <div>
+          <div class="ctrl"><label>Guest count <span id="gOut">60</span></label><input type="range" id="guests" min="30" max="100" value="60"></div>
+          <div class="ctrl"><label>Venue tier</label>
+            <select id="tier">
+              <option value="320">Hacienda all-inclusive (~$320/guest)</option>
+              <option value="180" selected>Villa + own vendors (~$180/guest)</option>
+              <option value="425">Luxury resort package (~$425/guest)</option>
+            </select></div>
+          <div class="ctrl"><label>Season</label>
+            <select id="season">
+              <option value="1">Off-peak (May-Nov) - best rates</option>
+              <option value="1.18">Peak (Dec-April) - +18%</option>
+            </select></div>
+          <div class="ctrl"><label>Photography &amp; video <span id="phOut">$2,100</span></label><input type="range" id="photo" min="1200" max="3500" value="2100" step="100"></div>
+          <div class="ctrl"><label>Flowers &amp; decor <span id="flOut">$2,000</span></label><input type="range" id="flowers" min="800" max="3500" value="2000" step="100"></div>
+        </div>
+        <div class="readout">
+          <div class="lbl">Estimated all-in</div>
+          <div class="big" id="total">$0</div>
+          <div class="bd" id="breakdown"></div>
+          <div class="flag" id="flag"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="sec-head"><div class="kick">Stay On Track</div><h2>Planning checklist</h2></div>
+    <p class="sub">Tap a card to mark it done. Built for a destination timeline - start ~10-12 months out.</p>
+    <div class="progressbar"><i id="bar"></i></div>
+    <div class="check" id="check"></div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">Mulberry Grove - An intimate Puerto Rico celebration - <b>50-75 guests</b> - <b>$10K-$20K</b><br>Confirm all pricing and availability with venues directly before booking.</div>
+</footer>
+<script>
+function art(a,b,c){return '<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+
+  '<defs><linearGradient id="g'+a.replace(/#/g,"")+'" x1="0" y1="0" x2="0" y2="1">'+
+  '<stop offset="0" stop-color="'+a+'"/><stop offset="1" stop-color="'+b+'"/></linearGradient></defs>'+
+  '<rect width="400" height="200" fill="url(#g'+a.replace(/#/g,"")+')"/>'+
+  '<circle cx="60" cy="150" r="70" fill="'+c+'" opacity="0.5"/>'+
+  '<circle cx="330" cy="60" r="55" fill="'+c+'" opacity="0.4"/>'+
+  '<circle cx="250" cy="170" r="40" fill="#f6efe4" opacity="0.35"/>'+
+  '<path d="M0 160 Q100 120 200 150 T400 140 V200 H0 Z" fill="#3f1322" opacity="0.35"/>'+
+  '</svg>';}
+const venues=[
+  {n:"Mansion Hacienda Villa Bonita",l:"Isabela / Aguadilla (West Coast)",t:"fit",
+   art:art("#7c8a3d","#5a1f30","#c2cf94"),
+   d:"Villas, lush gardens, a pool terrace and a natural cave for ceremonies. On-site lodging and full coordination - a true villa-style fit, and the garden green suits the palette.",
+   cap:"50-80 guests",lodge:"On-site villas",price:"$8K-$14K",sub:"venue + pkg, ~60",
+   url:"https://www.mansionvillabonitapr.com/"},
+  {n:"Hacienda222",l:"North coast (near beaches)",t:"fit",
+   art:art("#a9596a","#5a1f30","#d8a7ad"),
+   d:"All-inclusive: symbolic ceremony, farm-to-table surf &amp; turf, open bar, DJ, decor &amp; photography. Weekdays discounted. They handle planning end-to-end.",
+   cap:"Up to ~70 guests",lodge:"Nearby",price:"$12K-$18K",sub:"all-inclusive, ~60",
+   url:"https://hacienda222.com/packages/"},
+  {n:"Vizcaya Villa",l:"Garden estate venue",t:"fit",
+   art:art("#c2cf94","#7c8a3d","#eef0db"),
+   d:"Raw-space villa: garden ceremony, lakeside cocktail pavilion, artisan ballroom and bridal/groom suites. Bring your own caterer to control spend.",
+   cap:"50-132 guests",lodge:"Off-site",price:"$3K + vendors",sub:"space from $3K",
+   url:"https://www.zola.com/wedding-vendors/wedding-venues/vizcaya-villa"},
+  {n:"Hacienda Siesta Alegre",l:"Rio Grande (30 min from San Juan)",t:"stretch",
+   art:art("#8a5a2c","#5a1f30","#d8a7ad"),
+   d:"Spanish-colonial hacienda near El Yunque - arched doorways, terracotta roofs, exclusive use on your day. Romantic, well-known, and garden-rich.",
+   cap:"Intimate up to 200",lodge:"Nearby",price:"$15K-$22K",sub:"venue + catering, ~60",
+   url:"https://www.haciendasiestaalegre.com/"},
+  {n:"The Royal Isabela",l:"Isabela (clifftop)",t:"dream",
+   art:art("#5a1f30","#3f1322","#a9596a"),
+   d:"Clifftop ceremonies over crystal water, farm-to-table cuisine by an award-winning chef, exotic gardens, and a little house for the wedding party.",
+   cap:"Intimate",lodge:"On-site casitas",price:"$20K-$30K+",sub:"venue + dining",
+   url:"https://www.royalisabela.com/"},
+  {n:"Dorado Beach, Ritz-Carlton Reserve",l:"Dorado (private former estate)",t:"dream",
+   art:art("#3f1322","#5a1f30","#b08833"),
+   d:"The island's most private setting - private villas, spa, on-site chef, palm-framed open-air ceremonies. The ultimate splurge.",
+   cap:"Up to 200",lodge:"On-site villas",price:"$50K+ min",sub:"luxury minimum",
+   url:"https://www.ritzcarlton.com/en/hotels/sjuri-dorado-beach-a-ritz-carlton-reserve/weddings/"},
+];
+const tierName={fit:"In budget",stretch:"Stretch",dream:"Dream / over"};
+const grid=document.getElementById('grid');
+function render(f){
+  grid.innerHTML='';
+  venues.filter(v=>f==='all'||v.t===f).forEach(v=>{
+    grid.insertAdjacentHTML('beforeend',
+    '<div class="card">'+
+      '<div class="photo">'+v.art+'<span class="tier '+v.t+'">'+tierName[v.t]+'</span></div>'+
+      '<div class="top"><h3>'+v.n+'</h3><div class="loc">'+v.l+'</div></div>'+
+      '<div class="body"><p class="desc">'+v.d+'</p>'+
+        '<div class="meta"><div>Capacity<b>'+v.cap+'</b></div><div>Lodging<b>'+v.lodge+'</b></div></div></div>'+
+      '<div class="price"><div class="pl">Estimated</div><div class="pn">'+v.price+' <small>'+v.sub+'</small></div></div>'+
+      '<a class="cta" href="'+v.url+'" target="_blank" rel="noopener">Visit venue site &rarr;</a>'+
+    '</div>');
+  });
+}
+render('all');
+document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');render(b.dataset.f);
+});
+const g=document.getElementById('guests'),tier=document.getElementById('tier'),
+season=document.getElementById('season'),photo=document.getElementById('photo'),flowers=document.getElementById('flowers');
+const fmt=n=>'$'+Math.round(n).toLocaleString();
+function calc(){
+  const guests=+g.value,per=+tier.value,s=+season.value,ph=+photo.value,fl=+flowers.value;
+  const venueFood=guests*per*s,attire=1800,stationery=300,favors=350,music=1000,planner=1500,misc=900;
+  const total=venueFood+ph+fl+attire+stationery+favors+music+planner+misc;
+  gOut.textContent=guests;phOut.textContent=fmt(ph);flOut.textContent=fmt(fl);
+  document.getElementById('total').textContent=fmt(total);
+  document.getElementById('breakdown').innerHTML=
+    '<div><span>Venue, food &amp; bar</span><span>'+fmt(venueFood)+'</span></div>'+
+    '<div><span>Photo &amp; video</span><span>'+fmt(ph)+'</span></div>'+
+    '<div><span>Flowers &amp; decor</span><span>'+fmt(fl)+'</span></div>'+
+    '<div><span>Attire</span><span>'+fmt(attire)+'</span></div>'+
+    '<div><span>Coordinator</span><span>'+fmt(planner)+'</span></div>'+
+    '<div><span>Music, favors, misc.</span><span>'+fmt(music+favors+stationery+misc)+'</span></div>';
+  const flag=document.getElementById('flag');
+  if(total<=20000){flag.className='flag ok';flag.textContent='Within your $10K-$20K target. Nice work.';}
+  else if(total<=26000){flag.className='flag warn';flag.textContent='Slightly over - trim guests, go off-peak, or use a raw-space villa with your own vendors.';}
+  else{flag.className='flag warn';flag.textContent='Well over budget. Consider villa + own caterer, off-peak dates, or fewer guests.';}
+}
+[g,tier,season,photo,flowers].forEach(el=>el.addEventListener('input',calc));calc();
+const tasks=[["10-12 mo","Set the budget & guest list"],["10-12 mo","Tour & book your venue"],
+["9-10 mo","Hire a local PR coordinator"],["8-9 mo","Book photographer & video"],
+["8 mo","Send save-the-dates"],["6-7 mo","Reserve guest room block"],
+["6 mo","Book catering & bar"],["5 mo","Florals, decor & rentals"],
+["4 mo","Order attire & fittings"],["3 mo","File PR marriage license"],
+["2 mo","Send invitations & track RSVPs"],["1 mo","Finalize headcount & timeline"],
+["1 wk","Confirm vendors & pack"]];
+const check=document.getElementById('check'),bar=document.getElementById('bar');
+tasks.forEach(t=>{const el=document.createElement('div');el.className='task';
+  el.innerHTML='<div class="when">'+t[0]+'</div><div class="tt">'+t[1]+'</div>';
+  el.onclick=()=>{el.classList.toggle('done');
+    bar.style.width=(document.querySelectorAll('.task.done').length/tasks.length*100)+'%';};
+  check.appendChild(el);});
+</script>
+</body>
+</html>
