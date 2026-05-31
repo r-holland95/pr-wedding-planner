@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light only">
-<title>Mulberry Grove — Puerto Rico Wedding Venues</title>
+<title>Mulberry Grove — Puerto Rico &amp; Colombia Wedding Venues</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -47,6 +47,10 @@ section{padding:clamp(48px,9vw,74px) 0}
 .kick{letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:#a9596a;font-weight:600}
 .sub{color:#6b5a55;max-width:660px;margin-bottom:32px;font-size:clamp(.95rem,3.2vw,1rem)}
 
+.countrytabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;border-bottom:1px solid #e2d4c6;padding-bottom:16px}
+.ctab{font-family:'Fraunces',serif;font-size:1rem;border:1.5px solid #5a1f30;background:transparent;color:#5a1f30;padding:9px 20px;border-radius:8px;cursor:pointer;transition:.2s}
+.ctab:hover{background:rgba(90,31,48,.07)}
+.ctab.active{background:#5a1f30;color:#fbf7f0}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
 .fbtn{font-family:'Outfit';font-size:.85rem;border:1px solid #e2d4c6;background:transparent;color:#2a1a1f;padding:10px 18px;border-radius:30px;cursor:pointer;transition:.2s}
 .fbtn:hover{border-color:#a9596a}
@@ -113,9 +117,9 @@ footer b{color:#c2cf94}
 <body>
 <header class="hero">
   <div class="wrap">
-    <div class="tagline">Puerto Rico &middot; Mulberry Grove Wedding</div>
+    <div class="tagline">Puerto Rico &amp; Colombia &middot; Mulberry Grove Wedding</div>
     <h1>Say <em>"si"</em><br>among merlot &amp; moss.</h1>
-    <p class="lead">A curated planner for an intimate 50-75 guest celebration in deep wine, blush, and garden green - gorgeous villa-style venues with honest pricing.</p>
+    <p class="lead">A curated planner for an intimate 50-75 guest celebration in deep wine, blush, and garden green - gorgeous villa-style venues across Puerto Rico and Colombia, with honest pricing.</p>
     <div class="swatches">
       <div class="sw" style="background:#5a1f30"></div>
       <div class="sw" style="background:#a9596a"></div>
@@ -133,7 +137,12 @@ footer b{color:#c2cf94}
 <section>
   <div class="wrap">
     <div class="sec-head"><div class="kick">The Shortlist</div><h2>Venues worth the flight</h2></div>
-    <p class="sub">Each card shows an illustrated preview in your palette, the estimated venue + core package for ~60 guests, and a link straight to the venue. Filter by how they sit against your target budget.</p>
+    <p class="sub">Each card shows an illustrated preview in your palette, the estimated venue + core package for ~60 guests, and a link straight to the venue. Pick a country, then filter by how they sit against your target budget.</p>
+    <div class="countrytabs" id="countrytabs">
+      <button class="ctab active" data-c="all">All</button>
+      <button class="ctab" data-c="pr">🇵🇷 Puerto Rico</button>
+      <button class="ctab" data-c="co">🇨🇴 Colombia</button>
+    </div>
     <div class="filters" id="filters">
       <button class="fbtn active" data-f="all">All venues</button>
       <button class="fbtn" data-f="fit">In budget</button>
@@ -185,7 +194,7 @@ footer b{color:#c2cf94}
   </div>
 </section>
 <footer>
-  <div class="wrap">Mulberry Grove - An intimate Puerto Rico celebration - <b>50-75 guests</b> - <b>$10K-$20K</b><br>Confirm all pricing and availability with venues directly before booking.</div>
+  <div class="wrap">Mulberry Grove - An intimate Puerto Rico &amp; Colombia celebration - <b>50-75 guests</b> - <b>$10K-$20K</b><br>Confirm all pricing and availability with venues directly before booking.</div>
 </footer>
 <script>
 function art(a,b,c){return '<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+
@@ -243,16 +252,38 @@ const venues=[
    d:"The island's most private setting - private villas, spa, on-site chef, palm-framed open-air ceremonies. The ultimate splurge.",
    cap:"Up to 200",lodge:"On-site villas",price:"$50K+ min",sub:"luxury minimum",
    url:"https://www.ritzcarlton.com/en/hotels/sjuri-dorado-beach-a-ritz-carlton-reserve/weddings/"},
+  {n:"Casa 1537",l:"Cartagena - Walled City",t:"stretch",c:"co",
+   art:art("#a9596a","#5a1f30","#b08833"),
+   d:"Iconic 16th-century colonial mansion in Cartagena's historic center. Six salons + two outdoor courtyards, stone arches, candlelit grand hall, and 8 on-site guest rooms. Books out year-round - reserve early.",
+   cap:"Intimate to large",lodge:"8 on-site rooms",price:"$18K-$28K",sub:"venue + catering, ~60",
+   url:"https://www.casa1537.com/?lang=en"},
+  {n:"Casa de Buganvilias",l:"Villa de Leiva (Boyaca highlands)",t:"fit",
+   art:art("#7c8a3d","#5a1f30","#d8a7ad"),
+   d:"Countryside destination venue surrounded by bougainvillea and mountain views near the colonial town of Villa de Leiva. Magical, garden-forward setting - strong fit for the boho Mulberry Grove palette.",
+   cap:"Medium weddings",lodge:"Nearby in town",price:"$10K-$16K",sub:"venue + pkg, ~60",
+   url:"https://www.casadebuganvilias.com/"},
+  {n:"Villa Celeste",l:"Llanogrande / Rionegro (near Medellin)",t:"fit",
+   art:art("#c2cf94","#7c8a3d","#eef0db"),
+   d:"Countryside estate 15 min from Medellin's airport - a striking 21x21m main hall with 8m ceilings plus expansive green lawns. Suits boho, modern, rustic or elegant looks. Up to 350 guests.",
+   cap:"Up to 350 guests",lodge:"Nearby hotels",price:"$10K-$20K",sub:"venue + vendors, ~60",
+   url:"https://two.travel/villa-celeste-medellin/"},
 ];
 const tierName={fit:"In budget",stretch:"Stretch",dream:"Dream / over"};
 const grid=document.getElementById('grid');
-function render(f){
+let curCountry='all',curTier='all';
+function render(){
   grid.innerHTML='';
-  venues.filter(v=>f==='all'||v.t===f).forEach(v=>{
+  const list=venues.filter(v=>{
+    const c=v.c||'pr';
+    return (curCountry==='all'||c===curCountry)&&(curTier==='all'||v.t===curTier);
+  });
+  if(!list.length){grid.innerHTML='<p class="note">No venues match this filter.</p>';return;}
+  list.forEach(v=>{
+    const flag=(v.c||'pr')==='co'?'🇨🇴 ':'🇵🇷 ';
     grid.insertAdjacentHTML('beforeend',
     '<div class="card">'+
       '<div class="photo">'+v.art+'<span class="tier '+v.t+'">'+tierName[v.t]+'</span></div>'+
-      '<div class="top"><h3>'+v.n+'</h3><div class="loc">'+v.l+'</div></div>'+
+      '<div class="top"><h3>'+v.n+'</h3><div class="loc">'+flag+v.l+'</div></div>'+
       '<div class="body"><p class="desc">'+v.d+'</p>'+
         '<div class="meta"><div>Capacity<b>'+v.cap+'</b></div><div>Lodging<b>'+v.lodge+'</b></div></div></div>'+
       '<div class="price"><div class="pl">Estimated</div><div class="pn">'+v.price+' <small>'+v.sub+'</small></div></div>'+
@@ -260,10 +291,14 @@ function render(f){
     '</div>');
   });
 }
-render('all');
+render();
+document.querySelectorAll('.ctab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.ctab').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');curCountry=b.dataset.c;render();
+});
 document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('active'));
-  b.classList.add('active');render(b.dataset.f);
+  b.classList.add('active');curTier=b.dataset.f;render();
 });
 const g=document.getElementById('guests'),tier=document.getElementById('tier'),
 season=document.getElementById('season'),photo=document.getElementById('photo'),flowers=document.getElementById('flowers');
